@@ -167,7 +167,7 @@ public struct DataState<T> : Swift.Equatable where T : Swift.Equatable {
   public let empty: Swift.Bool
   public let loading: Swift.Bool
   public init(data: T? = nil, exception: Swift.String? = nil, empty: Swift.Bool = false, loading: Swift.Bool = false)
-  public static func == (a: RefinerSDK.DataState<T>, b: RefinerSDK.DataState<T>) -> Swift.Bool
+  public static func == (lhs: RefinerSDK.DataState<T>, rhs: RefinerSDK.DataState<T>) -> Swift.Bool
 }
 public enum RefinerEnvironment : Swift.String, Swift.Codable, Swift.Equatable {
   case dev
