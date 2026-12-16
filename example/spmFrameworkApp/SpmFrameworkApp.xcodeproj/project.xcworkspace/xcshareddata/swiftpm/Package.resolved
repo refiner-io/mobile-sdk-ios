@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/refiner-io/mobile-sdk-ios.git",
       "state" : {
-        "revision" : "350136fcdfe9f1c09d7d5c54dea857a230845f67",
-        "version" : "2.2.0"
+        "revision" : "0f1f387f02990c49a580b8819f0a11ccd51fff49",
+        "version" : "2.2.1"
       }
     }
   ],

@@ -420,7 +420,7 @@ enum RefinerColorScheme : NSInteger;
 /// scheme on every survey render and immediately if a survey is on screen. Kept in
 /// memory only; may be called before <code>initialize</code>.
 - (void)setColorScheme:(enum RefinerColorScheme)colorScheme;
-/// String variant matching the JavaScript SDK: <code>"auto" | "light" | "dark"</code>.
+/// String variant: <code>"auto" | "light" | "dark"</code>.
 /// Unknown values are ignored.
 - (void)setColorSchemeWithString:(NSString * _Nonnull)colorScheme;
 - (void)disableClient;
@@ -903,7 +903,7 @@ enum RefinerColorScheme : NSInteger;
 /// scheme on every survey render and immediately if a survey is on screen. Kept in
 /// memory only; may be called before <code>initialize</code>.
 - (void)setColorScheme:(enum RefinerColorScheme)colorScheme;
-/// String variant matching the JavaScript SDK: <code>"auto" | "light" | "dark"</code>.
+/// String variant: <code>"auto" | "light" | "dark"</code>.
 /// Unknown values are ignored.
 - (void)setColorSchemeWithString:(NSString * _Nonnull)colorScheme;
 - (void)disableClient;

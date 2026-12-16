@@ -417,7 +417,9 @@ final public class RefinerOrchestrator {
   final public func trackScreen(_ request: RefinerSDK.TrackScreenRequest) async
   final public func showForm(_ request: RefinerSDK.ShowFormRequest) async
   final public func partialSubmitForm(_ request: RefinerSDK.SubmitFormRequest) async
+  final public func partialSubmitForm(_ request: RefinerSDK.SubmitFormRequest, contextualData: Swift.String?) async
   final public func submitForm(_ request: RefinerSDK.SubmitFormRequest) async
+  final public func submitForm(_ request: RefinerSDK.SubmitFormRequest, contextualData: Swift.String?) async
   final public func dismissForm(_ request: RefinerSDK.FormActionRequest) async
   final public func markFormAsShown(_ request: RefinerSDK.FormActionRequest) async
   final public func ping(_ request: RefinerSDK.PingRequest) async
