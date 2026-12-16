@@ -1,22 +1,22 @@
 PODS:
-  - RefinerSDK (2.2.0)
+  - RefinerSDK (2.2.1)
 
 DEPENDENCIES:
-  - RefinerSDK (from `https://github.com/refiner-io/mobile-sdk-ios.git`, tag `2.2.0`)
+  - RefinerSDK (from `https://github.com/refiner-io/mobile-sdk-ios.git`, tag `2.2.1`)
 
 EXTERNAL SOURCES:
   RefinerSDK:
     :git: https://github.com/refiner-io/mobile-sdk-ios.git
-    :tag: 2.2.0
+    :tag: 2.2.1
 
 CHECKOUT OPTIONS:
   RefinerSDK:
     :git: https://github.com/refiner-io/mobile-sdk-ios.git
-    :tag: 2.2.0
+    :tag: 2.2.1
 
 SPEC CHECKSUMS:
-  RefinerSDK: b0ce2edbf59f96f68a7420f04aee8dd776cd111d
+  RefinerSDK: c3389e0d327a09cd3759017236aeb90f54f46aa6
 
-PODFILE CHECKSUM: 4f36be0fd6cb57bf85c1758cf4a992a8ae60fff2
+PODFILE CHECKSUM: 9ba003a25097a93694b4cdaa7f39c0eceb70818e
 
 COCOAPODS: 1.16.2

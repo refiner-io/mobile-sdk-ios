@@ -46,7 +46,7 @@ target 'YOUR_APPLICATION_NAME' do
 
   # ... beginning of your Podfile ...
 
-  pod 'RefinerSDK', :git => 'https://github.com/refiner-io/mobile-sdk-ios.git', :tag => '2.2.0'
+  pod 'RefinerSDK', :git => 'https://github.com/refiner-io/mobile-sdk-ios.git', :tag => '2.2.1'
 
   # ... remaining of your Podfile ...
 
@@ -133,7 +133,40 @@ The `Set Locale` method allows you to set or update the locale for a user.
 The expected format is a two letter [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code.
 
 ```swift
-Refiner.instance.setLocale(locale: "en")
+Refiner.instance.setLocale("en")
+```
+
+### Set Country
+
+By default, Refiner works out a user's country from their IP address. Use `Set Country` to set the country yourself, for example when your app already knows it from the user's profile. Setting the country turns off the IP-based detection.
+
+The expected format is a two letter [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code.
+
+Call `Set Country` before `Identify User`, so the country is sent from the first request on. The value is saved on the device and sent with every request.
+
+```swift
+Refiner.instance.setCountry("US")
+```
+
+### Set Color Scheme
+
+By default (`.auto`), surveys follow your app's light or dark appearance. That is the device setting, unless your app overrides it. Use `Set Color Scheme` to force a scheme, for example when your app has its own theme switch.
+
+| Value | Behaviour |
+|---|---|
+| `.auto` | Follows the app's light/dark appearance (default) |
+| `.light` | Always uses the light colors |
+| `.dark` | Always uses the dark colors |
+
+You can call `Set Color Scheme` at any time, also before initialization. A survey that is already open switches to the new scheme right away. The setting is not saved between app launches, so call it again on every launch, for example where you initialize Refiner.
+
+Dark mode colors are part of your survey design and are set in the Branding settings of a theme or survey. Surveys without dark mode colors are always shown with their light colors.
+
+```swift
+Refiner.instance.setColorScheme(.dark)
+
+// or with a string: "auto", "light" or "dark"
+Refiner.instance.setColorScheme("dark")
 ```
 
 ### Set User
