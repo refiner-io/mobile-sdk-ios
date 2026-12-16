@@ -5576,7 +5576,9 @@
             "genericSig": "<τ_0_0 where τ_0_0 : Swift.Equatable>",
             "sugared_genericSig": "<T where T : Swift.Equatable>",
             "static": true,
-            "implicit": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
             "funcSelfKind": "NonMutating"
           }
         ],
@@ -27365,9 +27367,9 @@
             "mangledName": "$s10RefinerSDK17WebViewControllerC07dismisscD0yyF",
             "moduleName": "RefinerSDK",
             "declAttributes": [
+              "Final",
               "Preconcurrency",
               "Custom",
-              "Final",
               "AccessControl"
             ],
             "isFromExtension": true,
@@ -30239,14 +30241,14 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Models\/DataState.swift",
       "kind": "BooleanLiteral",
-      "offset": 538,
+      "offset": 664,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Models\/DataState.swift",
       "kind": "BooleanLiteral",
-      "offset": 569,
+      "offset": 695,
       "length": 5,
       "value": "false"
     },
@@ -30610,7 +30612,14 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Refiner.swift",
       "kind": "BooleanLiteral",
-      "offset": 3936,
+      "offset": 3226,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Refiner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4701,
       "length": 5,
       "value": "false"
     },
@@ -30658,15 +30667,22 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RefinerOrchestrator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2236,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RefinerOrchestrator.swift",
       "kind": "StringLiteral",
-      "offset": 22349,
+      "offset": 24886,
       "length": 24,
       "value": "\"ProjectId is required!\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RefinerOrchestrator.swift",
       "kind": "StringLiteral",
-      "offset": 22413,
+      "offset": 24950,
       "length": 55,
       "value": "\"Refiner SDK not initialized. Call initialize() first.\""
     },
@@ -30675,7 +30691,7 @@
       "kind": "StringLiteral",
       "offset": 395,
       "length": 7,
-      "value": "\"2.2.1\""
+      "value": "\"2.3.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Storage\/RefinerSettingsKeys.swift",
@@ -30785,28 +30801,28 @@
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RequestQueue.swift",
       "kind": "IntegerLiteral",
-      "offset": 2338,
+      "offset": 2904,
       "length": 10,
       "value": "50000000"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RequestQueue.swift",
       "kind": "Array",
-      "offset": 2462,
+      "offset": 3028,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RequestQueue.swift",
       "kind": "BooleanLiteral",
-      "offset": 2494,
+      "offset": 3060,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/mobile-sdk-ios-internal\/Sources\/RefinerSDK\/Core\/RequestQueue.swift",
       "kind": "BooleanLiteral",
-      "offset": 3031,
+      "offset": 3597,
       "length": 4,
       "value": "true"
     },

@@ -396,7 +396,8 @@ enum RefinerColorScheme : NSInteger;
 - (BOOL)identifyUserWithUserId:(NSString * _Nullable)userId userTraits:(NSDictionary<NSString *, id> * _Nullable)userTraits locale:(NSString * _Nullable)locale signature:(NSString * _Nullable)signature writeOperation:(NSString * _Nullable)writeOperation error:(NSError * _Nullable * _Nullable)error;
 /// Stores a user locally without firing the network request. Mirrors source.
 - (BOOL)setUserWithUserId:(NSString * _Nullable)userId userTraits:(NSDictionary<NSString *, id> * _Nullable)userTraits locale:(NSString * _Nullable)locale signature:(NSString * _Nullable)signature error:(NSError * _Nullable * _Nullable)error;
-/// Resets the locally-stored user. Recommended on logout.
+/// Resets the locally-stored user, including its signature and the <code>addToResponse</code> data,
+/// and closes an open survey. Works while the client is disabled. Recommended on logout.
 - (void)resetUser;
 - (void)trackEventWithName:(NSString * _Nonnull)name;
 - (void)trackScreenWithName:(NSString * _Nonnull)name;
